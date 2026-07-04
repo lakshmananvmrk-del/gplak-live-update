@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>GPLAK LIVE UPDATE</title>
+
+    <style>
+        body {
+            margin: 0;
+            background: #09090b;
+            color: white;
+            font-family: Arial, sans-serif;
+        }
+
+        .header {
+            text-align: center;
+            padding: 25px;
+            border-bottom: 1px solid #27272a;
+        }
+
+        .header h1 {
+            margin: 0;
+            color: #fbbf24;
+            font-size: 36px;
+        }
+
+        .header p {
+            color: #a1a1aa;
+        }
+
+        .market {
+            max-width: 900px;
+            margin: 50px auto;
+            padding: 20px;
+        }
+
+        .price-box {
+            background: #18181b;
+            border: 1px solid #3f3f46;
+            border-radius: 20px;
+            margin-bottom: 25px;
+            padding: 20px;
+        }
+
+        .price-box h2 {
+            margin: 0 0 15px 0;
+            color: #fbbf24;
+        }
+    </style>
+
+    <script
+        type="module"
+        src="https://widgets.tradingview-widget.com/w/en/tv-single-ticker.js">
+    </script>
+
+</head>
+
+<body>
+
+    <div class="header">
+
+        <h1>GPLAK LIVE UPDATE</h1>
+
+        <p>LIVE MARKET PRICE</p>
+
+    </div>
+
+
+    <div class="market">
+
+        <div class="price-box">
+
+            <h2>GOLD XAUUSD</h2>
+
+            <tv-single-ticker
+                symbol="OANDA:XAUUSD">
+            </tv-single-ticker>
+
+        </div>
+
+
+        <div class="price-box">
+
+            <h2>SILVER XAGUSD</h2>
+
+            <tv-single-ticker
+                symbol="OANDA:XAGUSD">
+            </tv-single-ticker>
+
+        </div>
+
+
+        <div class="price-box">
+
+            <h2>USD / INR</h2>
+
+            <tv-single-ticker
+                symbol="FX_IDC:USDINR">
+            </tv-single-ticker>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>
